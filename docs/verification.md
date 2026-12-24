@@ -31,7 +31,7 @@ In the reference environment, [assembling the two components](../scripts/downloa
 
 We downloaded all ten files from the [private Hub snapshot](https://huggingface.co/SerejkaP/EmptyDepth3D/tree/b496bd14a69fc26cc16b8d283807faf27bb23edb) into an empty cache with authenticated access. All SHA-256 hashes matched the local originals. On Windows, `--full` fetched the complete checkpoint. Under WSL, the script assembled the downloaded heads and adapter with a local copy of DAP using `--dap`. Both outputs matched the full checkpoint hash above.
 
-An anonymous metadata request to the [pinned DAP revision](https://huggingface.co/Insta360-Research/DAP-weights/tree/841dee1c335dd1b835903cfd2051cdcf3262eeda) confirmed its revision, size and SHA-256. Anonymous end-to-end downloads of EmptyDepth3D remain untested.
+We tested both download modes without credentials in a [fresh clone of the public release](https://github.com/SerejkaP/EmptyDepth3D/tree/6a873f6c324a5edf034267ada124e887ac738ac6), using a separate empty Hugging Face cache for each run. The default command downloaded the heads, adapter and [pinned DAP weights](https://huggingface.co/Insta360-Research/DAP-weights/tree/841dee1c335dd1b835903cfd2051cdcf3262eeda). The assembled checkpoint matched the `--full` download byte for byte. All 1,114 tensors matched in name, shape, dtype and value. With the assembled checkpoint and cached OneFormer and LaMa weights, the [quick start example](../README.md#quick-start) reproduced the `--finite-scales` PLY checksum above.
 
 | Stage | Verified contents |
 |:--|:--|
