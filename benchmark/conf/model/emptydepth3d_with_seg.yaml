@@ -1,0 +1,10 @@
+name: emptydepth3d_with_seg
+save_name: emptydepth3d_with_seg
+params:
+  dap_weights_path: ${oc.env:EMPTYDEPTH3D_WEIGHTS,../weights/best.pth}
+  dap_depth_scale: 100
+  dap_num_passes: 2   # 1 = no seam blending, 2 = shift W/2, 4 = shift W/4
+  with_empty_depth: True
+  with_occlusion_segmentation: False
+  use_boundary_correction: False
+  use_bilateral_correction: False

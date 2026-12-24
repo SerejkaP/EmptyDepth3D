@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="34" viewBox="0 0 92 34" role="img" aria-label="Method">
+  <title>Method</title>
+  <rect x="0.5" y="2.5" width="91" height="29" rx="6" fill="#242e40" stroke="#627087" stroke-opacity="0.55"/>
+  <g transform="translate(9 8.5) scale(0.7)" fill="none" color="#7de1d3" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m3 7.5 9-4.3 9 4.3-9 4.4L3 7.5ZM3 12l9 4.4 9-4.4M3 16.5l9 4.4 9-4.4"/>
+  </g>
+  <text x="32" y="21.7" font-family="Segoe UI, Arial, Liberation Sans, sans-serif" font-size="13.5" font-weight="600" fill="#fff">Method</text>
+</svg>

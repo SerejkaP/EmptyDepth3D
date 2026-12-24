@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="470" viewBox="0 0 630 470" role="img" aria-labelledby="title desc">
+  <title id="title">SceneDAP heads and the Empty Depth adapter</title>
+  <desc id="desc">Shared features feed the depth, occlusion, boundary and veracity heads, and the adapter. The Empty Depth head combines adapter features with the four predictions to estimate empty-room depth.</desc>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g>
+    <rect x="-168.13" y="199.38" width="436.25" height="70" fill="#fff2cc" stroke="#d6b656" transform="rotate(-90 50 234.38)"/>
+    <rect x="150" y="40" width="120" height="70" fill="#fff2cc" stroke="#d6b656"/>
+    <rect x="150" y="120" width="120" height="70" fill="#d5e8d4" stroke="#82b366"/>
+    <rect x="150" y="200" width="120" height="70" fill="#d5e8d4" stroke="#82b366"/>
+    <rect x="150" y="280" width="120" height="70" fill="#d5e8d4" stroke="#82b366"/>
+    <rect x="150" y="360" width="120" height="70" fill="#d5e8d4" stroke="#82b366"/>
+    <rect x="335" y="360" width="120" height="70" fill="#d5e8d4" stroke="#82b366"/>
+  </g>
+  <g fill="#fff" stroke="#000" stroke-linejoin="round">
+    <path d="M85 70H130v-10L150 75l-20 15v-10H85Z"/>
+    <path d="M85 150H130v-10L150 155l-20 15v-10H85Z"/>
+    <path d="M85 230H130v-10L150 235l-20 15v-10H85Z"/>
+    <path d="M84 310H130v-10L150 315l-20 15v-10H84Z"/>
+    <path d="M85 390H130v-10L150 395l-20 15v-10H85Z"/>
+    <path d="M270 390H315v-10L335 395l-20 15v-10H270Z"/>
+  </g>
+  <g fill="#000">
+    <path d="M270 75H504" stroke="#000"/>
+    <path d="M510 75l-9 -4.5 2.5 4.5 -2.5 4.5Z"/>
+    <path d="M270 155H504" stroke="#000"/>
+    <path d="M510 155l-9 -4.5 2.5 4.5 -2.5 4.5Z"/>
+    <path d="M270 235H504" stroke="#000"/>
+    <path d="M510 235l-9 -4.5 2.5 4.5 -2.5 4.5Z"/>
+    <path d="M270 315H504" stroke="#000"/>
+    <path d="M510 315l-9 -4.5 2.5 4.5 -2.5 4.5Z"/>
+    <path d="M455 395H504" stroke="#000"/>
+    <path d="M510 395l-9 -4.5 2.5 4.5 -2.5 4.5Z"/>
+  </g>
+  <g fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2 2">
+    <path d="M270 92.5H310V374H327"/>
+    <path d="M335 374l-13 -5 3 5 -3 5Z" stroke="none" fill="#000"/>
+    <path d="M270 172.5H300V374H310"/>
+    <path d="M270 252.5H290V374H300"/>
+    <path d="M270 332.5H280V374H290"/>
+  </g>
+  <g fill="#000" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">
+    <text x="50" y="238.38" transform="rotate(-90 50 234.38)">Features</text>
+    <text x="210" y="79">Depth Head</text>
+    <text x="210" y="159">Occlusion Head</text>
+    <text x="210" y="239">Boundary Head</text>
+    <text x="210" y="319">Veracity Head</text>
+    <text x="210" y="391.5">Empty Depth <tspan x="210" dy="15">Adapter</tspan></text>
+    <text x="395" y="399">Empty Depth Head</text>
+    <text x="555" y="79">Depth Map</text>
+    <text x="555" y="159">Occlusion Map</text>
+    <text x="555" y="238.38">Boundary Map</text>
+    <text x="555" y="319">Veracity Map</text>
+    <text x="555" y="391.5">Empty Depth <tspan x="555" dy="15">Map</tspan></text>
+  </g>
+</svg>

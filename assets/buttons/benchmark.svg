@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="34" viewBox="0 0 114 34" role="img" aria-label="Benchmark">
+  <title>Benchmark</title>
+  <rect x="0.5" y="2.5" width="113" height="29" rx="6" fill="#242e40" stroke="#627087" stroke-opacity="0.55"/>
+  <g transform="translate(9 8.5) scale(0.7)" fill="none" color="#c3bbff" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.4 17.5a9.4 9.4 0 1 1 17.2 0H3.4ZM12 14l5-6"/>
+    <circle cx="12" cy="14" r="1.7" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="32" y="21.7" font-family="Segoe UI, Arial, Liberation Sans, sans-serif" font-size="13.5" font-weight="600" fill="#fff">Benchmark</text>
+</svg>

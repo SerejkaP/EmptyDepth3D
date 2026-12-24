@@ -1,0 +1,6 @@
+name: ob3d
+path: test/ob3d
+restricted_data_path: ${.path}/restricted_files.txt
+pano_width: 1600
+pano_height: 800
+tile_size: 400

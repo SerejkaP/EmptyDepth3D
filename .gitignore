@@ -1,0 +1,36 @@
+# Local environments and build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+/method/tests/
+/benchmark/tests/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*
+# Local datasets and outputs. The vendored dinov3/data package is source.
+/data/
+/datasets/
+/benchmark/test/
+/benchmark/splits_*/
+outputs/
+runs/
+checkpoints/
+weights/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.ply
+*.exr
+*.log
+*.npy
+*.zip
+*.tar*

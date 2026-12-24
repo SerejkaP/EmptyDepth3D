@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="34" viewBox="0 0 94 34" role="img" aria-label="Download weights on Hugging Face">
+  <title>Download weights on Hugging Face</title>
+  <rect x="0.5" y="2.5" width="93" height="29" rx="6" fill="#242e40" stroke="#627087" stroke-opacity="0.55"/>
+  <g transform="translate(9 8.5) scale(0.7)" fill="none" color="#ffcb61" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 3v12m-4.8-4.7 4.8 4.8 4.8-4.8M4 15v4.5h16V15"/>
+  </g>
+  <text x="32" y="21.7" font-family="Segoe UI, Arial, Liberation Sans, sans-serif" font-size="13.5" font-weight="600" fill="#fff">Weights</text>
+</svg>

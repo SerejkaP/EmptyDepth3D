@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="34" viewBox="0 0 110 34" role="img" aria-label="Quick start">
+  <title>Quick start</title>
+  <rect x="0.5" y="2.5" width="109" height="29" rx="6" fill="#096b65" stroke="#627087" stroke-opacity="0.55"/>
+  <g transform="translate(9 8.5) scale(0.7)" fill="none" color="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M7 4.8 18 12 7 19.2Z" fill="currentColor" stroke-width="1.2"/>
+  </g>
+  <text x="32" y="21.7" font-family="Segoe UI, Arial, Liberation Sans, sans-serif" font-size="13.5" font-weight="600" fill="#fff">Quick start</text>
+</svg>

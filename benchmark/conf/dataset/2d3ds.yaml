@@ -1,0 +1,6 @@
+name: 2d3ds
+path: test/2d3ds
+restricted_data_path: ${.path}/restricted_files.txt
+pano_width: 4096
+pano_height: 2048
+tile_size: 1080

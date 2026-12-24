@@ -1,0 +1,32 @@
+# Historical control. For the main method pass model=emptydepth3d_with_seg.
+defaults:
+  - model: without_empty_with_seg
+  - dataset: 2d3ds
+  - _self_
+
+generation_iters: -1
+save_path: outputs/scenes
+splits_path: splits
+generate: true
+# Validate all selected source and target files before loading metrics or generating scenes.
+strict_inputs: false
+# Only generated PLY files are eligible for cleanup. Set false to retain them.
+remove_generate: true
+# Set false to retain rendered views. Both cleanup flags respect restricted_data_path.
+remove_renders: true
+
+tensorboard:
+  enabled: true
+  log_dir: null
+  flush_secs: 30
+  log_images: true
+  max_images_per_scene: 5
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: outputs/${now:%Y-%m-%d_%H-%M-%S}
+  sweep:
+    dir: outputs/${now:%Y-%m-%d_%H-%M-%S}
+    subdir: ${hydra.job.override_dirname}

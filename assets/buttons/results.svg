@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="34" viewBox="0 0 89 34" role="img" aria-label="Results">
+  <title>Results</title>
+  <rect x="0.5" y="2.5" width="88" height="29" rx="6" fill="#242e40" stroke="#627087" stroke-opacity="0.55"/>
+  <g transform="translate(9 8.5) scale(0.7)" fill="none" color="#a1c7ff" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.5 3.5v17h17M8 16V11m5 5V5m5 11V9" stroke-width="2.2"/>
+  </g>
+  <text x="32" y="21.7" font-family="Segoe UI, Arial, Liberation Sans, sans-serif" font-size="13.5" font-weight="600" fill="#fff">Results</text>
+</svg>
